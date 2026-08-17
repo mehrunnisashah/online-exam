@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ExamPro | Online Examination System</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Poppins:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <nav id="navbar">
+        <div class="container nav-inner">
+            <a href="#home" class="logo">📝 <span>ExamPro</span></a>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#exams">Exams</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="menu-btn" id="menu-btn" aria-label="Menu">☰</button>
+        </div>
+    </nav>
+
+    <!-- HOME / HERO -->
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <img src="images/hero.jpg" alt="Online Exam">
+            <div class="overlay"></div>
+        </div>
+        <div class="hero-content">
+            <p class="badge">Smart • Secure • Instant Results</p>
+            <h1>Online Examination<br><span>Made Simple</span></h1>
+            <p class="desc">Take quizzes and exams anytime, anywhere. Real-time timer, instant scoring, and detailed results.</p>
+            <div class="hero-btns">
+                <a href="#exams" class="btn btn-primary">Browse Exams</a>
+                <a href="#exams" class="btn btn-outline">Start Practice</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXAM LISTING -->
+    <section id="exams" class="section">
+        <div class="container">
+            <div class="section-head">
+                <p class="label">Available Tests</p>
+                <h2>Choose Your Exam</h2>
+                <p class="sub">Select an exam below to begin. Each test has a timer and instant result.</p>
+            </div>
+            <div class="exam-grid" id="exam-grid">
+                <!-- Filled by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- QUIZ INTERFACE (hidden by default) -->
+    <section id="quiz-section" class="section quiz-section hidden">
+        <div class="container">
+            <div class="quiz-header">
+                <div>
+                    <h2 id="quiz-title">Exam Title</h2>
+                    <p id="quiz-meta">Subject • Questions • Duration</p>
+                </div>
+                <div class="timer-box">
+                    <span class="timer-label">Time Left</span>
+                    <span id="timer">00:00</span>
+                </div>
+            </div>
+
+            <div class="quiz-progress">
+                <div class="progress-bar"><div class="progress-fill" id="progress-fill"></div></div>
+                <span id="progress-text">Question 1 of 10</span>
+            </div>
+
+            <div class="question-card" id="question-card">
+                <!-- Question rendered by JS -->
+            </div>
+
+            <div class="quiz-nav">
+                <button class="btn btn-secondary" id="prev-btn">← Previous</button>
+                <button class="btn btn-primary" id="next-btn">Next →</button>
+                <button class="btn btn-danger hidden" id="submit-btn">Submit Exam</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- RESULT SECTION (hidden by default) -->
+    <section id="result-section" class="section result-section hidden">
+        <div class="container">
+            <div class="result-card">
+                <div class="result-icon" id="result-icon">🎉</div>
+                <h2 id="result-title">Exam Completed!</h2>
+                <p id="result-subtitle">Here's how you performed</p>
+
+                <div class="score-circle">
+                    <span id="score-percent">0%</span>
+                </div>
+
+                <div class="score-details">
+                    <div class="score-item">
+                        <span class="num" id="score-correct">0</span>
+                        <span class="txt">Correct</span>
+                    </div>
+                    <div class="score-item">
+                        <span class="num" id="score-wrong">0</span>
+                        <span class="txt">Wrong</span>
+                    </div>
+                    <div class="score-item">
+                        <span class="num" id="score-total">0</span>
+                        <span class="txt">Total</span>
+                    </div>
+                </div>
+
+                <div class="answer-review" id="answer-review">
+                    <!-- Review list by JS -->
+                </div>
+
+                <div class="result-btns">
+                    <button class="btn btn-primary" id="retake-btn">Retake Exam</button>
+                    <a href="#exams" class="btn btn-outline-dark" id="back-exams-btn">Back to Exams</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section about-section">
+        <div class="container">
+            <div class="section-head">
+                <p class="label">Why ExamPro</p>
+                <h2>About the Platform</h2>
+            </div>
+            <div class="about-grid">
+                <div class="about-card">
+                    <span>⏱️</span>
+                    <h3>Real Timer</h3>
+                    <p>Countdown timer simulates real exam pressure and auto-submits when time ends.</p>
+                </div>
+                <div class="about-card">
+                    <span>📊</span>
+                    <h3>Instant Results</h3>
+                    <p>Get score, percentage, correct/wrong answers immediately after submission.</p>
+                </div>
+                <div class="about-card">
+                    <span>📱</span>
+                    <h3>Fully Responsive</h3>
+                    <p>Works perfectly on mobile, tablet and desktop screens.</p>
+                </div>
+                <div class="about-card">
+                    <span>🔒</span>
+                    <h3>Clean & Simple</h3>
+                    <p>Distraction-free interface focused only on questions and answers.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT / FOOTER -->
+    <section id="contact" class="section contact-section">
+        <div class="container">
+            <div class="contact-box">
+                <h2>Need Help?</h2>
+                <p>For any queries regarding exams or technical issues, reach out to us.</p>
+                <p class="contact-info">📧 support@exampro.com &nbsp;|&nbsp; 📞 +1 (555) 234-5678</p>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>© 2026 ExamPro — Online Examination System. All rights reserved.</p>
+            <p>Made for internship frontend task</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
